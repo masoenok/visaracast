@@ -1,0 +1,44 @@
+{
+  "name": "VisaraCast",
+  "subtitle": "IPTV für iPhone und iPad",
+  "iconURL": "https://raw.githubusercontent.com/masoenok/visaracast/main/altstore-icon.png",
+  "tintColor": "#00E5FF",
+  "apps": [
+    {
+      "name": "VisaraCast",
+      "bundleIdentifier": "tv.visaracast.ios",
+      "developerName": "VisaraCast",
+      "subtitle": "Live-TV, Programmführer und Archiv",
+      "localizedDescription": "VisaraCast spielt IPTV-Playlists (M3U, Enigma) mit Programmführer und Archiv — die iOS-Version der VisaraCast-TV-App.",
+      "iconURL": "https://raw.githubusercontent.com/masoenok/visaracast/main/altstore-icon.png",
+      "tintColor": "#00E5FF",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "VisaraCast lädt Senderlisten und Streams von Geräten in deinem Heimnetz, zum Beispiel von der FritzBox."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.7.1",
+          "buildVersion": "11",
+          "date": "2026-12-04",
+          "localizedDescription": "Web-Einstellungen: Apps-Bereich neu – Logos, sauberes Raster.",
+          "downloadURL": "https://github.com/masoenok/visaracast/releases/download/ios-v0.7.1/VisaraCast-0.7.1.ipa",
+          "size": 15686140,
+          "minOSVersion": "16.0\r"
+        },
+        {
+          "version": "0.7.0",
+          "buildVersion": "10",
+          "date": "2026-12-03",
+          "localizedDescription": "Einstellungen von einem anderen VisaraCast-Gerät übernehmen (Quellen → Von anderem Gerät übernehmen). Zugänge liegen jetzt im iOS-Schlüsselbund.",
+          "downloadURL": "https://github.com/masoenok/visaracast/releases/download/ios-v0.7.0/VisaraCast-0.7.0.ipa",
+          "size": 15677420,
+          "minOSVersion": "16.0\r"
+        }
+      ]
+    }
+  ]
+}

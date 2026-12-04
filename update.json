@@ -1,0 +1,9 @@
+{
+  "versionCode": 157,
+  "versionName": "2.1.97",
+  "apkUrl": "https://github.com/masoenok/visaracast/releases/download/v2.1.97/visaracast-2.1.97-armeabi-v7a.apk",
+  "apkUrl_arm64-v8a": "https://github.com/masoenok/visaracast/releases/download/v2.1.97/visaracast-2.1.97-arm64-v8a.apk",
+  "apkUrl_armeabi-v7a": "https://github.com/masoenok/visaracast/releases/download/v2.1.97/visaracast-2.1.97-armeabi-v7a.apk",
+  "apkUrl_x86_64": "https://github.com/masoenok/visaracast/releases/download/v2.1.97/visaracast-2.1.97-x86_64.apk",
+  "notes": "Auto-Update greift jetzt zuverlässig: Die App prüft nicht mehr nur beim Start, sondern auch beim Aufwachen aus dem Standby und stündlich — ein TV, auf dem die App offen bleibt, bekommt neue Versionen trotzdem"
+}
