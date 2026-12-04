@@ -1,0 +1,9 @@
+{
+  "versionCode": 158,
+  "versionName": "2.1.98",
+  "apkUrl": "https://github.com/masoenok/visaracast/releases/download/v2.1.98/visaracast-2.1.98-armeabi-v7a.apk",
+  "apkUrl_arm64-v8a": "https://github.com/masoenok/visaracast/releases/download/v2.1.98/visaracast-2.1.98-arm64-v8a.apk",
+  "apkUrl_armeabi-v7a": "https://github.com/masoenok/visaracast/releases/download/v2.1.98/visaracast-2.1.98-armeabi-v7a.apk",
+  "apkUrl_x86_64": "https://github.com/masoenok/visaracast/releases/download/v2.1.98/visaracast-2.1.98-x86_64.apk",
+  "notes": "Web-Einstellungen: Apps-Bereich neu — Logos der Dienste und App-Symbole, sauberes Raster; die übrigen Apps des Geräts sind eingeklappt und durchsuchbar."
+}
