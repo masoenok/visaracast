@@ -1,0 +1,44 @@
+{
+  "name": "VisaraCast",
+  "subtitle": "IPTV für iPhone und iPad",
+  "iconURL": "https://raw.githubusercontent.com/masoenok/visaracast/main/altstore-icon.png",
+  "tintColor": "#00E5FF",
+  "apps": [
+    {
+      "name": "VisaraCast",
+      "bundleIdentifier": "tv.visaracast.ios",
+      "developerName": "VisaraCast",
+      "subtitle": "Live-TV, Programmführer und Archiv",
+      "localizedDescription": "VisaraCast spielt IPTV-Playlists (M3U, Enigma) mit Programmführer und Archiv — die iOS-Version der VisaraCast-TV-App.",
+      "iconURL": "https://raw.githubusercontent.com/masoenok/visaracast/main/altstore-icon.png",
+      "tintColor": "#00E5FF",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "VisaraCast lädt Senderlisten und Streams von Geräten in deinem Heimnetz, zum Beispiel von der FritzBox."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.8.4",
+          "buildVersion": "18",
+          "date": "2026-12-04",
+          "localizedDescription": "Schneller Start, weniger Akku: Programmführer und Senderlogos werden gespeichert statt bei jedem Start neu aufgebaut; Logos verkleinert.",
+          "downloadURL": "https://github.com/masoenok/visaracast/releases/download/ios-v0.8.4/VisaraCast-0.8.4.ipa",
+          "size": 32763137,
+          "minOSVersion": "16.0\r"
+        },
+        {
+          "version": "0.8.3",
+          "buildVersion": "17",
+          "date": "2026-12-04",
+          "localizedDescription": "VLC sparsamer: einfacheres Deinterlacing, weniger Rechenarbeit beim Dekodieren — weniger Akku bei 1080i-Sendern.",
+          "downloadURL": "https://github.com/masoenok/visaracast/releases/download/ios-v0.8.3/VisaraCast-0.8.3.ipa",
+          "size": 32569306,
+          "minOSVersion": "16.0\r"
+        }
+      ]
+    }
+  ]
+}
