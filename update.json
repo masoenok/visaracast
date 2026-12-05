@@ -1,0 +1,11 @@
+{
+  "versionCode": 159,
+  "versionName": "2.1.99",
+  "apkUrl": "https://github.com/masoenok/visaracast/releases/download/v2.1.99/visaracast-2.1.99-armeabi-v7a.apk",
+  "apkUrl_arm64-v8a": "https://github.com/masoenok/visaracast/releases/download/v2.1.99/visaracast-2.1.99-arm64-v8a.apk",
+  "apkUrl_armeabi-v7a": "https://github.com/masoenok/visaracast/releases/download/v2.1.99/visaracast-2.1.99-armeabi-v7a.apk",
+  "apkUrl_x86_64": "https://github.com/masoenok/visaracast/releases/download/v2.1.99/visaracast-2.1.99-x86_64.apk",
+  "apkUrl_car_arm64-v8a": "https://github.com/masoenok/visaracast/releases/download/v2.1.99/visaracast-2.1.99-car-arm64-v8a.apk",
+  "apkUrl_car_armeabi-v7a": "https://github.com/masoenok/visaracast/releases/download/v2.1.99/visaracast-2.1.99-car-armeabi-v7a.apk",
+  "notes": "Android Auto: neue Auto-Variante fürs Handy — VisaraCast läuft im Stand auf dem Autobildschirm (nur wenn das GPS zeigt, dass das Auto steht)."
+}
